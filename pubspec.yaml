@@ -30,6 +30,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  # Diperlukan agar registrant plugin web (firebase_core_web) ikut ter-resolve
+  # saat build web. Tidak dipakai langsung oleh kode aplikasi.
+  flutter_web_plugins:
+    sdk: flutter
   material_ui: ^1.1.0
 
   # The following adds the Cupertino Icons font to your application.

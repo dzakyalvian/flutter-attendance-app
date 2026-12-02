@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342677277439",
+    "project_id": "flutter-attendance-app-af88e",
+    "storage_bucket": "flutter-attendance-app-af88e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342677277439:android:e88c087d9971e2e9739aca",
+        "android_client_info": {
+          "package_name": "com.example.flutter_attendance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADzBAYq-8JMaBfyHliNAeoc2j9rAlPpFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
